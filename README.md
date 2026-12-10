@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0027-remove-element) |
 | [0048-rotate-image](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0268-missing-number) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0371-sum-of-two-integers) |
@@ -367,4 +369,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0070-climbing-stairs) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
