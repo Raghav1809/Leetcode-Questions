@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0171-excel-sheet-column-number) |
 | [0258-add-digits](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0268-missing-number) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0070-climbing-stairs) |
 | [0338-counting-bits](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0392-is-subsequence) |
 | [0877-stone-game](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0877-stone-game) |
@@ -361,4 +363,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Raghav1809/Leetcode-Questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
