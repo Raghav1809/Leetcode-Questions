@@ -378,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0046-permutations) |
+| [0077-combinations](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0078-subsets) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Raghav1809/Leetcode-Questions/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Combinatorics
