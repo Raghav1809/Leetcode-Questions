@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0338-counting-bits) |
 | [0371-sum-of-two-integers](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0389-find-the-difference) |
+| [0401-binary-watch](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0401-binary-watch) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Raghav1809/Leetcode-Questions/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Prefix Sum
 |  |
@@ -380,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0078-subsets) |
+| [0401-binary-watch](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0401-binary-watch) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Raghav1809/Leetcode-Questions/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Combinatorics
 |  |
