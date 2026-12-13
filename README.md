@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0409-longest-palindrome) |
+| [0560-subarray-sum-equals-k](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0771-jewels-and-stones) |
 | [0888-fair-candy-swap](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0888-fair-candy-swap) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Raghav1809/Leetcode-Questions/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0455-assign-cookies) |
+| [0560-subarray-sum-equals-k](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0724-find-pivot-index) |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Raghav1809/Leetcode-Questions/tree/master/1480-running-sum-of-1d-array) |
 | [2485-find-the-pivot-integer](https://github.com/Raghav1809/Leetcode-Questions/tree/master/2485-find-the-pivot-integer) |
