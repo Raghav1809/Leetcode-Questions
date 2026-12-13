@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0209-minimum-size-subarray-sum](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0268-missing-number) |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0392-is-subsequence) |
 | [0877-stone-game](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0877-stone-game) |
