@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0344-reverse-string) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0242-valid-anagram) |
@@ -404,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0455-assign-cookies) |
 ## Counting Sort
 |  |
@@ -439,4 +443,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0128-longest-consecutive-sequence) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Raghav1809/Leetcode-Questions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
